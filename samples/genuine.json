@@ -1,0 +1,17 @@
+{
+ "subject": "Updated bank account",
+ "emails": [
+  {
+   "From": "ap@acme-buyer.example",
+   "Reply-To": "ap@acme-buyer.example",
+   "Date": "2026-12-01T10:00:00+05:30",
+   "Body": "Please send the invoice and payment details."
+  },
+  {
+   "From": "accounts@northwind-supplies.example",
+   "Reply-To": "accounts@northwind-supplies.example",
+   "Date": "2026-12-15T09:15:00+05:30",
+   "Body": "We have moved to a new bank from this month. Please verify with us by phone before paying.\nBeneficiary: Northwind Supplies Pvt Ltd\nAccount Number: 445566778899\nIFSC: SBIN0005678"
+  }
+ ]
+}

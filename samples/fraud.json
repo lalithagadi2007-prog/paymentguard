@@ -1,0 +1,17 @@
+{
+ "subject": "Invoice 1042 payment",
+ "emails": [
+  {
+   "From": "ap@acme-buyer.example",
+   "Reply-To": "ap@acme-buyer.example",
+   "Date": "2026-12-01T10:00:00+05:30",
+   "Body": "Please send the invoice and payment details."
+  },
+  {
+   "From": "accounts@northvvind-supplies.example",
+   "Reply-To": "nw.payments@freemail.example",
+   "Date": "2026-12-10T18:30:00+05:30",
+   "Body": "Urgent payment required. Change bank details immediately.\nBeneficiary: NW Global Traders\nAccount Number: 556677889900\nIFSC: YESB0009876\nTransfer immediately and do not delay. This is a confidential payment."
+  }
+ ]
+}

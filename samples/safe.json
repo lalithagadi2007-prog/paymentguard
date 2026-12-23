@@ -1,0 +1,17 @@
+{
+ "subject": "Invoice 1041",
+ "emails": [
+  {
+   "From": "ap@acme-buyer.example",
+   "Reply-To": "ap@acme-buyer.example",
+   "Date": "2026-12-01T10:00:00+05:30",
+   "Body": "Please send the invoice and payment details."
+  },
+  {
+   "From": "accounts@northwind-supplies.example",
+   "Reply-To": "accounts@northwind-supplies.example",
+   "Date": "2026-12-02T11:00:00+05:30",
+   "Body": "Invoice 1041 is attached.\nBeneficiary: Northwind Supplies Pvt Ltd\nAccount Number: 123456789012\nIFSC: HDFC0001234"
+  }
+ ]
+}
